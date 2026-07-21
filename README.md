@@ -1,32 +1,45 @@
-# 📚 Library Management System
+ # 📚 Library Management System
 
-A simple and user-friendly **Library Management System (LMS)** built with **PHP** and **MySQL**. This project helps librarians manage books, members, and book issuing/returning efficiently.
+A simple **Library Management System (LMS)** developed using **PHP** and **MySQL** as a course project for the **Database Management System (DBMS)** course. The system helps manage library operations such as book records, member information, book issuing, returns, and transaction history.
+
+---
+
+## 📖 Project Overview
+
+This project was created to demonstrate the practical implementation of database concepts including:
+
+- Database Design
+- CRUD Operations (Create, Read, Update, Delete)
+- Primary & Foreign Keys
+- SQL Queries
+- User Authentication
+- Data Management
 
 ---
 
 ## 🚀 Features
 
+- 📚 Manage Books
+- 👥 Manage Members
 - 🔐 User Login System
-- 📖 Book Management
-- 👥 Member Management
 - 📤 Issue Books
 - 📥 Return Books
-- 📋 Transaction History
-- 📊 Dashboard Overview
+- 📄 View Transactions
+- 📊 Dashboard
 - 👤 User Profile Management
 
 ---
 
 ## 🛠️ Technologies Used
 
-- Frontend: HTML, CSS
-- Backend: PHP
-- Database: MySQL
-- Server: XAMPP / Apache
+- **Frontend:** HTML, CSS
+- **Backend:** PHP
+- **Database:** MySQL
+- **Server:** XAMPP / Apache
 
 ---
 
-## 📁 Project Structure
+## 📂 Project Structure
 
 ```
 Library-Management-System/
@@ -35,12 +48,12 @@ Library-Management-System/
 │── index.php
 │── issue.php
 │── issue_save.php
-│── library.sql
-│── logout.php
 │── members.php
 │── profile.php
 │── return.php
 │── transactions.php
+│── logout.php
+│── library.sql
 ```
 
 ---
@@ -50,56 +63,45 @@ Library-Management-System/
 1. Clone the repository.
 
 ```bash
-git clone https://github.com/Mumu1109/Library-Management-System.git
+git clone https://github.com/YourUsername/Library-Management-System.git
 ```
 
-2. Move the project folder to the **htdocs** directory in XAMPP.
+2. Move the project folder to the **htdocs** directory (XAMPP).
 
-3. Start **Apache** and **MySQL** from XAMPP.
+3. Start **Apache** and **MySQL**.
 
-4. Create a new database.
+4. Import the `library.sql` file into phpMyAdmin.
 
-5. Import the `library.sql` file into MySQL.
-
-6. Open your browser and visit:
+5. Open your browser and visit:
 
 ```
-http://localhost/Library-Management-System/
+http://localhost/Library-Management-System
 ```
 
 ---
 
-## 📸 Modules
+## 🎯 Learning Objectives
 
-- Dashboard
-- Books
-- Members
-- Issue Book
-- Return Book
-- Transactions
-- Profile
+This project helped me practice:
 
----
-
-## 🎯 Project Objective
-
-The main goal of this project is to simplify library operations by providing an easy-to-use system for managing books, members, and borrowing records while reducing manual paperwork.
+- Database design and normalization
+- SQL queries
+- PHP-MySQL connectivity
+- CRUD operations
+- Session management
+- Building a complete database-driven web application
 
 ---
 
-## 🔮 Future Improvements
+## 🎓 Academic Information
 
-- Book Search & Filter
-- Fine Calculation
-- Email Notifications
-- Barcode Scanner Integration
-- Admin & Student Roles
-- Report Generation
-- Responsive UI
+**Course:** Database Management System (DBMS)
+
+This project was developed as part of the DBMS course to apply theoretical database concepts in a real-world web application.
 
 ---
 
-## 👩‍💻 Developed By
+## 👩‍💻 Author
 
 **Samia Akter Mumu**
 
@@ -109,4 +111,4 @@ Department of Computer Science and Engineering (CSE)
 
 ## 📄 License
 
-This project is created for educational purposes.
+This project is developed for educational purposes only.
