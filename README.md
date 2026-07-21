@@ -53,7 +53,7 @@ Library-Management-System/
 │── return.php
 │── transactions.php
 │── logout.php
-│── library.ms.sql
+│── library_ms.sql
 ```
 
 ---
@@ -70,7 +70,7 @@ git clone https://github.com/YourUsername/Library-Management-System.git
 
 3. Start **Apache** and **MySQL**.
 
-4. Import the `library.sql` file into phpMyAdmin.
+4. Import the `library_ms.sql` file into phpMyAdmin.
 
 5. Open your browser and visit:
 
