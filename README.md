@@ -53,7 +53,7 @@ Library-Management-System/
 │── return.php
 │── transactions.php
 │── logout.php
-│── library.sql
+│── library.ms.sql
 ```
 
 ---
